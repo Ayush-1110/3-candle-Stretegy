@@ -16,7 +16,7 @@ async def webhook(request: Request):
 @app.get("/trigger")
 def trigger(event: str = "test", amount: int = 0):
     requests.post(
-        "https://YOUR-RENDER-URL/webhook",
+        "https://three-candle-stretegy.onrender.com/webhook",
         json={"event": event, "amount": amount}
     )
     return {"sent": True}
